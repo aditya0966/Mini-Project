@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Stay Hydrated",
+    "description": "Drink at least 8 glasses of water daily. Proper hydration helps with digestion, skin health, and overall energy levels.",
+    "category": "Nutrition",
+    "tips": [
+      "Carry a water bottle everywhere",
+      "Drink a glass of water when you wake up",
+      "Eat water-rich fruits like watermelon",
+      "Monitor urine color for hydration status"
+    ],
+    "icon": "💧"
+  },
+  {
+    "id": 2,
+    "title": "Exercise Regularly",
+    "description": "Aim for at least 30 minutes of moderate exercise daily. Physical activity improves mental health and reduces disease risk.",
+    "category": "Fitness",
+    "tips": [
+      "Start with walking or jogging",
+      "Do stretching exercises daily",
+      "Join a local gym or yoga class",
+      "Take stairs instead of elevators"
+    ],
+    "icon": "🏃"
+  },
+  {
+    "id": 3,
+    "title": "Get Adequate Sleep",
+    "description": "Adults need 7-9 hours of quality sleep per night. Good sleep is essential for memory, mood, and immune function.",
+    "category": "Mental Health",
+    "tips": [
+      "Maintain a consistent sleep schedule",
+      "Avoid screens 1 hour before bed",
+      "Keep bedroom cool and dark",
+      "Avoid caffeine after 2 PM"
+    ],
+    "icon": "😴"
+  },
+  {
+    "id": 4,
+    "title": "Eat a Balanced Diet",
+    "description": "Include fruits, vegetables, whole grains, and proteins in your daily diet. Limit processed foods and sugar.",
+    "category": "Nutrition",
+    "tips": [
+      "Eat 5 servings of fruits and vegetables daily",
+      "Choose whole grains over refined",
+      "Limit sugar and salt intake",
+      "Include lean proteins in meals"
+    ],
+    "icon": "🥗"
+  },
+  {
+    "id": 5,
+    "title": "Practice Mental Wellness",
+    "description": "Take time for meditation, deep breathing, and stress management techniques to maintain mental health.",
+    "category": "Mental Health",
+    "tips": [
+      "Practice 10 minutes of meditation daily",
+      "Learn deep breathing exercises",
+      "Maintain a gratitude journal",
+      "Seek professional help when needed"
+    ],
+    "icon": "🧘"
+  },
+  {
+    "id": 6,
+    "title": "Regular Health Checkups",
+    "description": "Schedule annual health checkups to detect and prevent potential health issues early.",
+    "category": "Prevention",
+    "tips": [
+      "Get annual blood work done",
+      "Monitor blood pressure regularly",
+      "Visit dentist every 6 months",
+      "Get recommended vaccinations"
+    ],
+    "icon": "🩺"
+  }
+]

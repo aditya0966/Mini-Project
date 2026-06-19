@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "PM-KISAN",
+    "description": "Direct income support of ₹6,000 per year to small and marginal farmer families through Direct Benefit Transfer.",
+    "category": "Agriculture",
+    "eligibility": "Small and marginal farmer families",
+    "benefit": "₹6,000 per year in three installments",
+    "icon": "🌾"
+  },
+  {
+    "id": 2,
+    "title": "Ayushman Bharat",
+    "description": "World's largest health insurance scheme providing coverage up to ₹5 lakh per family per year for secondary and tertiary care hospitalization.",
+    "category": "Healthcare",
+    "eligibility": "Economically vulnerable families",
+    "benefit": "₹5 lakh health coverage per family",
+    "icon": "🏥"
+  },
+  {
+    "id": 3,
+    "title": "Pradhan Mantri Awas Yojana",
+    "description": "Housing for all scheme providing financial assistance for construction of pucca houses to eligible beneficiaries.",
+    "category": "Housing",
+    "eligibility": "EWS and LIG households",
+    "benefit": "Financial assistance up to ₹2.67 lakh",
+    "icon": "🏠"
+  },
+  {
+    "id": 4,
+    "title": "MUDRA Yojana",
+    "description": "Provides loans up to ₹10 lakh to non-corporate, non-farm small/micro enterprises.",
+    "category": "Finance",
+    "eligibility": "Small business owners and entrepreneurs",
+    "benefit": "Loans up to ₹10 lakh",
+    "icon": "💰"
+  },
+  {
+    "id": 5,
+    "title": "Swachh Bharat Mission",
+    "description": "National campaign to clean streets, roads and infrastructure of the country's 4,041 statutory cities and towns.",
+    "category": "Sanitation",
+    "eligibility": "All citizens",
+    "benefit": "Subsidies for toilet construction",
+    "icon": "🧹"
+  },
+  {
+    "id": 6,
+    "title": "Digital India",
+    "description": "Initiative to ensure that government services are made available to citizens electronically by improved online infrastructure.",
+    "category": "Technology",
+    "eligibility": "All citizens",
+    "benefit": "Digital literacy and internet access",
+    "icon": "💻"
+  }
+]

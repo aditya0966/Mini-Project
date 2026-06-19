@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Police",
+    "number": "100",
+    "description": "For crime reporting, law & order issues, and general emergencies",
+    "category": "Law Enforcement",
+    "icon": "🚔"
+  },
+  {
+    "id": 2,
+    "name": "Fire Department",
+    "number": "101",
+    "description": "For fire emergencies, rescue operations, and disaster response",
+    "category": "Fire & Rescue",
+    "icon": "🚒"
+  },
+  {
+    "id": 3,
+    "name": "Ambulance",
+    "number": "108",
+    "description": "For medical emergencies requiring immediate hospital transport",
+    "category": "Medical Emergency",
+    "icon": "🚑"
+  },
+  {
+    "id": 4,
+    "name": "National Emergency Helpline",
+    "number": "112",
+    "description": "Single emergency number for Police, Fire, and Ambulance services",
+    "category": "General Emergency",
+    "icon": "📞"
+  },
+  {
+    "id": 5,
+    "name": "Women Helpline",
+    "number": "1091",
+    "description": "24-hour helpline for women in distress or facing domestic violence",
+    "category": "Women Safety",
+    "icon": "👩"
+  },
+  {
+    "id": 6,
+    "name": "Child Helpline",
+    "number": "1098",
+    "description": "For reporting child abuse, missing children, and child labor",
+    "category": "Child Safety",
+    "icon": "👶"
+  },
+  {
+    "id": 7,
+    "name": "Blood Bank",
+    "number": "104",
+    "description": "Information about blood banks and blood donation services",
+    "category": "Medical",
+    "icon": "🩸"
+  },
+  {
+    "id": 8,
+    "name": "Disaster Management",
+    "number": "1070",
+    "description": "For natural disasters like floods, earthquakes, and cyclones",
+    "category": "Disaster Relief",
+    "icon": "🌊"
+  },
+  {
+    "id": 9,
+    "name": "Cyber Crime Helpline",
+    "number": "1930",
+    "description": "For reporting online fraud, hacking, and cyber crimes",
+    "category": "Cyber Security",
+    "icon": "💻"
+  },
+  {
+    "id": 10,
+    "name": "Anti-Poison Helpline",
+    "number": "1066",
+    "description": "For cases of poisoning or overdose emergencies",
+    "category": "Medical",
+    "icon": "☠️"
+  }
+]

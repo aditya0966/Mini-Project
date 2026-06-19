@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "National Scholarship Portal",
+    "description": "Centralized portal for various scholarship schemes for students from Class 1 to PhD level across the country.",
+    "category": "General",
+    "eligibility": "Students from Class 1 to PhD",
+    "benefit": "Varies by scheme - covers tuition, maintenance allowance",
+    "deadline": "Rolling deadlines throughout the year",
+    "icon": "📚"
+  },
+  {
+    "id": 2,
+    "title": "Post Matric Scholarship",
+    "description": "Scholarship for students from SC/ST/OBC categories pursuing post-matriculation studies.",
+    "category": "Reserved Categories",
+    "eligibility": "SC/ST/OBC students post matriculation",
+    "benefit": "Full tuition + maintenance allowance",
+    "deadline": "October - December annually",
+    "icon": "🎓"
+  },
+  {
+    "id": 3,
+    "title": "INSPIRE Scholarship",
+    "description": "Innovation in Science Pursuit for Inspired Research - for top 1% students in class 12 board exams.",
+    "category": "Merit Based",
+    "eligibility": "Top 1% in class 12 boards",
+    "benefit": "₹80,000 per year for 5 years",
+    "deadline": "July - September annually",
+    "icon": "🔬"
+  },
+  {
+    "id": 4,
+    "title": "AICTE Pragati Scholarship",
+    "description": "Scholarship for girl students pursuing technical education at AICTE approved institutions.",
+    "category": "Women Empowerment",
+    "eligibility": "Girl students in technical education",
+    "benefit": "₹50,000 per year",
+    "deadline": "November - December annually",
+    "icon": "👩‍🔬"
+  },
+  {
+    "id": 5,
+    "title": "Central Sector Scholarship",
+    "description": "Merit-based scholarship for students from economically weaker sections pursuing higher education.",
+    "category": "Merit Based",
+    "eligibility": "Students with family income < ₹8 lakh",
+    "benefit": "₹10,000 - ₹20,000 per year",
+    "deadline": "August - October annually",
+    "icon": "⭐"
+  },
+  {
+    "id": 6,
+    "title": "Minority Scholarship",
+    "description": "Pre-matric and post-matric scholarships for students from notified minority communities.",
+    "category": "Minority Communities",
+    "eligibility": "Students from minority communities",
+    "benefit": "Covers tuition and maintenance",
+    "deadline": "September - November annually",
+    "icon": "🤲"
+  }
+]

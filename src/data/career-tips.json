@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Build a Strong Resume",
+    "description": "Your resume is your first impression. Keep it concise, relevant, and error-free. Use action verbs and quantify your achievements.",
+    "category": "Job Search",
+    "tips": [
+      "Keep resume to 1-2 pages",
+      "Use action verbs like 'achieved', 'led', 'improved'",
+      "Tailor resume for each job application",
+      "Include quantifiable achievements"
+    ],
+    "icon": "📝"
+  },
+  {
+    "id": 2,
+    "title": "Master Interview Skills",
+    "description": "Practice common interview questions, research the company, and prepare thoughtful questions to ask the interviewer.",
+    "category": "Interview",
+    "tips": [
+      "Research the company thoroughly",
+      "Practice STAR method for behavioral questions",
+      "Prepare 3-5 questions to ask",
+      "Dress professionally and arrive early"
+    ],
+    "icon": "🎤"
+  },
+  {
+    "id": 3,
+    "title": "Learn In-Demand Skills",
+    "description": "Stay updated with market trends and continuously upgrade your skills through online courses and certifications.",
+    "category": "Skills",
+    "tips": [
+      "Learn digital literacy basics",
+      "Develop communication skills",
+      "Consider online certifications",
+      "Stay updated with industry trends"
+    ],
+    "icon": "💡"
+  },
+  {
+    "id": 4,
+    "title": "Network Effectively",
+    "description": "Build professional relationships through LinkedIn, industry events, and alumni networks.",
+    "category": "Networking",
+    "tips": [
+      "Create a professional LinkedIn profile",
+      "Attend industry events and webinars",
+      "Join professional associations",
+      "Maintain regular contact with connections"
+    ],
+    "icon": "🤝"
+  },
+  {
+    "id": 5,
+    "title": "Develop Soft Skills",
+    "description": "Communication, teamwork, and problem-solving are crucial for career success in any field.",
+    "category": "Soft Skills",
+    "tips": [
+      "Practice active listening",
+      "Work on public speaking",
+      "Develop emotional intelligence",
+      "Learn conflict resolution"
+    ],
+    "icon": "🧠"
+  },
+  {
+    "id": 6,
+    "title": "Plan Your Career Path",
+    "description": "Set clear short-term and long-term career goals. Regularly review and adjust your career plan.",
+    "category": "Planning",
+    "tips": [
+      "Set SMART career goals",
+      "Identify skill gaps",
+      "Seek mentorship",
+      "Review and adjust goals quarterly"
+    ],
+    "icon": "🗺️"
+  }
+]
